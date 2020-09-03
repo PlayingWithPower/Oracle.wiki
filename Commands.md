@@ -57,7 +57,7 @@ Use this function to list all decks on this server. This command will organize b
 ## !deckstats [args] | [Season Name/all]
 Find information about a decks statistics on this server. Add the 'all' modifier to any query to find information across all seasons. This returns deck statistics about decks and users across specific seasons or all seasons.  
 ### Usage
-`!deckstats` Displays all deck information against the current season.  Decks on this list are displayed via the [[!setconfig]setconfig] deck threshold.  
+`!deckstats` Displays all deck information against the current season.  Decks on this list are displayed via the !setconfig deck threshold.  
 
 `!deckstats <DeckName>` - Displays statistics for a given deck for the current season. 
 
