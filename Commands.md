@@ -54,9 +54,28 @@ Use this function to list all decks on this server. This command will organize b
     * sansred
     * sansgreen
 
-## !deckstats
+## !deckstats [args] | [Season Name/all]
+Find information about a decks statistics on this server. Add the 'all' modifier to any query to find information across all seasons. This returns deck statistics about decks and users across specific seasons or all seasons.  
+### Usage
+`!deckstats` Displays all deck information against the current season.  Decks on this list are displayed via the !setconfig deck threshold.  
 
-## !deckinfo
+`!deckstats <DeckName>` - Displays statistics for a given deck for the current season. 
+
+`!deckstats <DeckName> | <Season Name>` - Displays statistics for a given deck for a given season.  Season names are case sensitive. 
+
+`!deckstats <DeckName> | all` - Displays statistics for a given deck across all seasons in the server.  
+
+`!deckstats @Username` - Displays deck statistics for a given user in the current season. 
+
+`!deckstats @Username | <Season Name>` - Displays deck statistics for a given user for a given season.
+
+`!deckstats @Username | all` - Displays deck statistics for a given user across all seasons in the server.  
+
+## !deckinfo [Deck Name]
+Displays information about a specific deck. Examples of information include: Deck Name, Commander, Color Identity, Author(s), Description, Deck List, Discord Link, Deck Type, and Primer Info. 
+
+### Usage
+`!deckinfo <Deck Name>` - Returns information for a given deck name.  
 
 # Game Commands
 
