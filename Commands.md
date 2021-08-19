@@ -36,7 +36,7 @@ Use this function to list all decks on this server. This command will organize b
     * Golgari
     * Boros
     * Simic
-* Shards/Wedges
+* **Shards/Wedges**
     * Bant
     * Esper
     * Grixis
@@ -47,7 +47,7 @@ Use this function to list all decks on this server. This command will organize b
     * Sultai
     * Mardu
     * Temur
-* 4-Color
+* **4-Color**
     * sanswhite
     * sansblue
     * sansblack
