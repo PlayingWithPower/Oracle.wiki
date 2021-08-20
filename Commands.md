@@ -79,11 +79,11 @@ Displays information about a specific deck. Examples of information include: Dec
 
 # Game Commands
 
-## !log
+## !log <@loser1> <@loser2> <@loser3> - Use this command once you have started a season to record game records into the bot's system. To successfully log matches, **the winner must type the log command and mention the three losers**. Logging matches is an important part of this bot and will allow you to record and review statistics about past games. All users must be **registered, using a deck and a season must be started** to successfully use this command
 
-## !info
+## !info <MatchID> - Use this function to find information about a match. This information includes: Winnners, Losers, Time the match took place, etc. Find matches with commands such as !recent, !pending or !disputed. Learn more about each of these functions using !help recent, !help pending or !help disputed
 
-## !pending
+## !pending - Use this function to see a list of unconfirmed matches. Matches can be unconfirmed in a few ways. The most common way is users forgetting to confirm or contest match logs. This function will allow you to find a list of all pending matches. Admins can then force these matches into an accepted state using the command !acceptmatch or they can delete them with !deletematch. More information found using !help acceptmatch and !help deletematch
 
 ## !disputed
 
