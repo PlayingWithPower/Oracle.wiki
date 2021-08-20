@@ -152,7 +152,8 @@ Use this function to set the configurations for your server. This is an Admin-On
 
     'Points Lost' - The number of points lost per lose
 
-    'Admin' - The Discord roles which are allowed to use admin commands
-
 ## !getconfig
 Use this function to get the current configurations for your server. This is an Admin-Only command and should be used in conjunction with !setconfig. This function should be used to check your current configurations for your server. To see more information about what configurations there are and their users, type !help setconfig
+
+## !admin
+Use this function to tell Oracle who has admin privileges. This is an Admin-Only command that should be used to allow users with certain @Discord Roles to access Admin-Only functions. This command has two modes: 'add' & 'remove'. 'Add' will add to your server's list of admin roles while 'Remove' will remove from your server's list of admin roles. Both accept multiple inputs, as is highlighted below
