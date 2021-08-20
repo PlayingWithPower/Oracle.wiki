@@ -79,50 +79,80 @@ Displays information about a specific deck. Examples of information include: Dec
 
 # Game Commands
 
-## !log <@loser1> <@loser2> <@loser3> - Use this command once you have started a season to record game records into the bot's system. To successfully log matches, **the winner must type the log command and mention the three losers**. Logging matches is an important part of this bot and will allow you to record and review statistics about past games. All users must be **registered, using a deck and a season must be started** to successfully use this command
+## !log [@loser1] [@loser2] [@loser3] 
+Use this command once you have started a season to record game records into the bot's system. To successfully log matches, **the winner must type the log command and mention the three losers**. Logging matches is an important part of this bot and will allow you to record and review statistics about past games. All users must be **registered, using a deck and a season must be started** to successfully use this command
 
-## !info <MatchID> - Use this function to find information about a match. This information includes: Winnners, Losers, Time the match took place, etc. Find matches with commands such as !recent, !pending or !disputed. Learn more about each of these functions using !help recent, !help pending or !help disputed
+## !info [MatchID]
+Use this function to find information about a match. This information includes: Winnners, Losers, Time the match took place, etc. Find matches with commands such as !recent, !pending or !disputed. Learn more about each of these functions using !help recent, !help pending or !help disputed
 
-## !pending - Use this function to see a list of unconfirmed matches. Matches can be unconfirmed in a few ways. The most common way is users forgetting to confirm or contest match logs. This function will allow you to find a list of all pending matches. Admins can then force these matches into an accepted state using the command !acceptmatch or they can delete them with !deletematch. More information found using !help acceptmatch and !help deletematch
+## !pending
+Use this function to see a list of unconfirmed matches. Matches can be unconfirmed in a few ways. The most common way is users forgetting to confirm or contest match logs. This function will allow you to find a list of all pending matches. Admins can then force these matches into an accepted state using the command !acceptmatch or they can delete them with !deletematch. More information found using !help acceptmatch and !help deletematch
 
 ## !disputed
+Use this function to see a list of disputed matches. Matches are disputed when any user contests a match log (downvotes their confirm message). This command is to see a list of these disputed matches, and then force accept or force delete the with the !acceptmatch or !deletematch commands. More information found using !help acceptmatch and !help deletematch
 
 # League Commands
 
 ## !register
+Use this function to register yourself for this server's league. Registering is a key step to accessing other portions of the bot. By registering your: matches will be logged, stats will be tracked, other users will be able to look you up and much more
 
 ## !top
+Use this function to see the top players on the leaderboard for this server's current season. Players are assigned a point based value based on their number of wins and losses. A win gains you X points, while a loss loses you Y points. The system accounts for an average of 25% winrate. You can also search for top by season! Adding the name of a season after !top gives you results from the past. The default number of games to appear on this list is 10 games. Admins are able to configure this value using !setconfig. Find more information about configurations with !help setconfig
 
 # Season Commands
 
-## !seasoninfo
+## !seasoninfo [Season Name]
+Use this function to see information about the specified season. This command defaults to the current season when provided no arguments. Information provided includes: Season Name, Season Start Date, Season End Date, etc
 
 # User Commands
 
 ## !profile
+Use this function to see information about a user's statistics on the server. These statistics include: Current Deck, Rating, Favorite Deck, Winrate and specific Deck Stats breakdown. This function defaults to the user typing the command, but can lookup other users
 
 ## !recent
+Use this function to see a list of recent matches. This command can look up by: user or season and can be modified with the key-words: 'Server' or 'More'. Typing 'Server' will provide recent matches on this server. Typing 'More' will increase the limit of returned matches
 
-## !use
+## !use [Deck Name]
+Use this function to set your current deck. Before using this command, make sure to type !register to register yourself for your server's league. This command will set your current deck until you change it. After setting your deck, you are able to log matches with other users. This command will check your server's list of usable decks, type !decks to see this list. If you wish to use a deck outside of this list, pleaseuse the 'Rogue' modifier to your command. Adding 'Rogue' to your !use command will let us know that you're using a list that isn't on your server's list of decks. You can log any deck with this modifier, and the bot will track your stats for each deck used with the 'Rogue' modifier
 
 # Admin Commands
 
 ## !startseason
+Use this function to start a new season for this server. This is an Admin-Only command. When you start a season, the bot will automatically name the season a numerical value and assign indefinite end date. When you start a season, users will be able to log matches, check their stats across decks and games, and much more. Seasons can be renamed and configured using a variety of commands including: !setseasonname, !setendseason, !endseason and !seasoninfo. Starting a season is one of the first steps to setting up this bot for your server
 
 ## !endseason
+Use this function to end a season. This is an Admin-Only command. When a season ends: leaderboards are reset, player's personal ratings are reset and rewards are distributed. This command will also tell you of any pending matches remaining in the current season. Ending a season is **final** and cannot be un-done
 
 ## !setseasonname
+Use this function to set the name of a season. This is an Admin-Only command that can be changed as many times as you want and as frequently as you want
 
 ## !setendseason
+Use this function to set an automatic end date to a season. This is an Admin-Only command. Similar to the !endseason function, you will provide this function a date at which you want the current season to end and it will end it automatically for you at the specified date. See !help endseason for more information on what ending a season does
 
 ## !acceptmatch
+Use this function to force accept a match. This is an Admin-Only command that should be used in conjunction with !pending or !disputed. Use this function to accept matches that are in a pending or disputed state. This will force the matches to be recognized and counted towards deckstats, ratings, and other aspects of the bot.Use !pending to find a list of matches that haven't been accepted. Use !disputed to find a list of matches that have been disputed
 
 ## !deletematch
-
+Use this function to force delete a match. This is an Admin-Only command that should be used in conjunction with !pending or !disputed and should be used with discretion. Admins should use this command when they feel a game was wrongfully submitted. This can be for a variety of reasons including: players disputing matches, cheating, or many other reasons.
+Use !pending to find a list of matches that haven't been accepted. Use !disputed to find a list of matches that have been disputed
 ## !add
 
 ## !removedeck
+Use this function to remove a deck from your server's list of decks.  This will remove the list, but will not remove stats about this deck from your server. This is an Admin-Only command to remove old and outdecked deck. Or ones that are simply not used on your server. Curating your decklist is entirely optional
 
 ## !setconfig
+Use this function to set the configurations for your server. This is an Admin-Only command. Default configurations for your server are provided without the need for this command. This command will let you fine tune this experience in a variety of categories. These categories are:
+    'Minimum Games' - The minimum number of games before a player shows up in !top
+
+    'Minimum Decks' - The minimum number of games before a deck shows up in !deckstats
+
+    'Leaderboard Length' - The number of players that show up on the leaderboard (!top)
+
+    'Points Gained' - The number of points gained per win
+
+    'Points Lost' - The number of points lost per lose
+
+    'Admin' - The Discord roles which are allowed to use admin commands
 
 ## !getconfig
+Use this function to get the current configurations for your server. This is an Admin-Only command and should be used in conjunction with !setconfig. This function should be used to check your current configurations for your server. To see more information about what configurations there are and their users, type !help setconfig
